@@ -1,0 +1,23 @@
+{
+  "name": "ai-office",
+  "version": "1.0.0",
+  "description": "AI Office with Telegram control and multi-agents",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "node --test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "pg": "^8.0.0",
+    "pino": "^8.0.0",
+    "telegraf": "^4.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  }
+}
